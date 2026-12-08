@@ -1,0 +1,185 @@
+{
+  "mutants": 14,
+  "killed": 14,
+  "mutation_score_percent": 100.0,
+  "detail": [
+    {
+      "mutant": "full_off_by_one",
+      "killed": true,
+      "failing_tests": [
+        "test_fill_overflow_drain_underflow",
+        "test_overflow_keeps_oldest_word",
+        "test_simultaneous_rw_all_levels",
+        "test_constrained_random",
+        "test_zz_coverage_report"
+      ]
+    },
+    {
+      "mutant": "empty_off_by_one",
+      "killed": true,
+      "failing_tests": [
+        "test_reset_state",
+        "test_single_write_read",
+        "test_fill_overflow_drain_underflow",
+        "test_overflow_keeps_oldest_word",
+        "test_simultaneous_rw_all_levels",
+        "test_pointer_wraparound",
+        "test_data_corners",
+        "test_reset_with_data_inside",
+        "test_constrained_random",
+        "test_zz_coverage_report"
+      ]
+    },
+    {
+      "mutant": "overflow_not_blocked",
+      "killed": true,
+      "failing_tests": [
+        "test_fill_overflow_drain_underflow",
+        "test_overflow_keeps_oldest_word",
+        "test_simultaneous_rw_all_levels",
+        "test_constrained_random",
+        "test_zz_coverage_report"
+      ]
+    },
+    {
+      "mutant": "underflow_not_blocked",
+      "killed": true,
+      "failing_tests": [
+        "test_fill_overflow_drain_underflow",
+        "test_simultaneous_rw_all_levels",
+        "test_constrained_random",
+        "test_zz_coverage_report"
+      ]
+    },
+    {
+      "mutant": "count_ignores_simul_rd",
+      "killed": true,
+      "failing_tests": [
+        "test_single_write_read",
+        "test_fill_overflow_drain_underflow",
+        "test_overflow_keeps_oldest_word",
+        "test_simultaneous_rw_all_levels",
+        "test_pointer_wraparound",
+        "test_data_corners",
+        "test_reset_with_data_inside",
+        "test_constrained_random",
+        "test_zz_coverage_report"
+      ]
+    },
+    {
+      "mutant": "count_ignores_simul_wr",
+      "killed": true,
+      "failing_tests": [
+        "test_single_write_read",
+        "test_fill_overflow_drain_underflow",
+        "test_overflow_keeps_oldest_word",
+        "test_simultaneous_rw_all_levels",
+        "test_pointer_wraparound",
+        "test_data_corners",
+        "test_reset_with_data_inside",
+        "test_constrained_random",
+        "test_zz_coverage_report"
+      ]
+    },
+    {
+      "mutant": "write_ptr_stuck",
+      "killed": true,
+      "failing_tests": [
+        "test_fill_overflow_drain_underflow",
+        "test_overflow_keeps_oldest_word",
+        "test_simultaneous_rw_all_levels",
+        "test_pointer_wraparound",
+        "test_data_corners",
+        "test_constrained_random",
+        "test_zz_coverage_report"
+      ]
+    },
+    {
+      "mutant": "read_ptr_skips",
+      "killed": true,
+      "failing_tests": [
+        "test_fill_overflow_drain_underflow",
+        "test_simultaneous_rw_all_levels",
+        "test_pointer_wraparound",
+        "test_data_corners",
+        "test_constrained_random",
+        "test_zz_coverage_report"
+      ]
+    },
+    {
+      "mutant": "data_bit_corrupt",
+      "killed": true,
+      "failing_tests": [
+        "test_single_write_read",
+        "test_fill_overflow_drain_underflow",
+        "test_overflow_keeps_oldest_word",
+        "test_simultaneous_rw_all_levels",
+        "test_pointer_wraparound",
+        "test_data_corners",
+        "test_constrained_random",
+        "test_zz_coverage_report"
+      ]
+    },
+    {
+      "mutant": "reset_keeps_count",
+      "killed": true,
+      "failing_tests": [
+        "test_reset_state",
+        "test_single_write_read",
+        "test_fill_overflow_drain_underflow",
+        "test_overflow_keeps_oldest_word",
+        "test_simultaneous_rw_all_levels",
+        "test_pointer_wraparound",
+        "test_data_corners",
+        "test_reset_with_data_inside",
+        "test_constrained_random",
+        "test_zz_coverage_report"
+      ]
+    },
+    {
+      "mutant": "reset_keeps_wptr",
+      "killed": true,
+      "failing_tests": [
+        "test_single_write_read",
+        "test_fill_overflow_drain_underflow",
+        "test_overflow_keeps_oldest_word",
+        "test_simultaneous_rw_all_levels",
+        "test_pointer_wraparound",
+        "test_data_corners",
+        "test_reset_with_data_inside",
+        "test_constrained_random",
+        "test_zz_coverage_report"
+      ]
+    },
+    {
+      "mutant": "overflow_flag_stuck_0",
+      "killed": true,
+      "failing_tests": [
+        "test_fill_overflow_drain_underflow",
+        "test_overflow_keeps_oldest_word",
+        "test_simultaneous_rw_all_levels",
+        "test_constrained_random",
+        "test_zz_coverage_report"
+      ]
+    },
+    {
+      "mutant": "underflow_flag_stuck_0",
+      "killed": true,
+      "failing_tests": [
+        "test_fill_overflow_drain_underflow",
+        "test_simultaneous_rw_all_levels",
+        "test_constrained_random",
+        "test_zz_coverage_report"
+      ]
+    },
+    {
+      "mutant": "simul_when_full_writes",
+      "killed": true,
+      "failing_tests": [
+        "test_simultaneous_rw_all_levels",
+        "test_constrained_random",
+        "test_zz_coverage_report"
+      ]
+    }
+  ]
+}

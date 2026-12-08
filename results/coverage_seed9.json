@@ -1,0 +1,22 @@
+{
+  "seed": 9,
+  "functional_coverage_percent": 100.0,
+  "bins": {
+    "reset_seen_empty": 3,
+    "fill_to_full": 2881,
+    "drain_to_empty": 962,
+    "one_entry_level": 2448,
+    "almost_full_level": 1936,
+    "overflow_attempt": 2090,
+    "underflow_attempt": 2091,
+    "simul_rw_mid": 5323,
+    "simul_rw_when_full": 609,
+    "simul_rw_when_empty": 668,
+    "pointer_wraparound": 542,
+    "data_all_zeros": 42,
+    "data_all_ones": 24,
+    "back_to_back_writes": 5395,
+    "back_to_back_reads": 5339,
+    "reset_with_data": 1
+  }
+}

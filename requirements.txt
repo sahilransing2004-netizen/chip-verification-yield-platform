@@ -1,0 +1,7 @@
+cocotb>=2.0
+pytest
+pandas
+numpy
+scikit-learn
+plotly
+dash

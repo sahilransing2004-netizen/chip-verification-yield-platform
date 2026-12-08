@@ -1,0 +1,10 @@
+build/
+__pycache__/
+*.pyc
+results/test_data_seed*.csv
+results/heldout_test_data_seed7.csv
+sim_build/
+.pytest_cache/
+.venv/
+demo.vcd
+demo.vvp

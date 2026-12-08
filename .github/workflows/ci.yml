@@ -1,0 +1,38 @@
+name: verification-regression
+on:
+  push:
+  pull_request:
+
+jobs:
+  rtl-regression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Icarus Verilog
+        run: sudo apt-get update && sudo apt-get install -y iverilog
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+      - name: Multi-seed regression (10 seeds, functional-coverage gate = 100%)
+        run: python regression.py 10
+      - name: Mutation test (testbench must kill every injected bug)
+        run: python mutation_test.py
+      - name: Capture waveform of seed 1
+        run: python run_sim.py --seed 1 --waves
+      - name: Yield analytics unit tests
+        run: python -m pytest tests -q
+      - name: Yield analysis + static dashboard
+        run: |
+          python -m yield_analytics.analyze
+          python -m yield_analytics.export_dashboard
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: verification-results
+          path: |
+            results/*.json
+            results/yield_dashboard.html
+            build/seed1/**/*.fst
+            build/seed*/results.xml

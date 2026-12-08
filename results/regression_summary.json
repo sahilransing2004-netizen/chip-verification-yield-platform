@@ -1,0 +1,78 @@
+{
+  "simulations": 10,
+  "tests_executed": 100,
+  "tests_failed": 0,
+  "runtime_s": 11.5,
+  "runs": [
+    {
+      "seed": 1,
+      "total": 10,
+      "failed": 0,
+      "failures": [],
+      "coverage": 100.0
+    },
+    {
+      "seed": 2,
+      "total": 10,
+      "failed": 0,
+      "failures": [],
+      "coverage": 100.0
+    },
+    {
+      "seed": 3,
+      "total": 10,
+      "failed": 0,
+      "failures": [],
+      "coverage": 100.0
+    },
+    {
+      "seed": 4,
+      "total": 10,
+      "failed": 0,
+      "failures": [],
+      "coverage": 100.0
+    },
+    {
+      "seed": 5,
+      "total": 10,
+      "failed": 0,
+      "failures": [],
+      "coverage": 100.0
+    },
+    {
+      "seed": 6,
+      "total": 10,
+      "failed": 0,
+      "failures": [],
+      "coverage": 100.0
+    },
+    {
+      "seed": 7,
+      "total": 10,
+      "failed": 0,
+      "failures": [],
+      "coverage": 100.0
+    },
+    {
+      "seed": 8,
+      "total": 10,
+      "failed": 0,
+      "failures": [],
+      "coverage": 100.0
+    },
+    {
+      "seed": 9,
+      "total": 10,
+      "failed": 0,
+      "failures": [],
+      "coverage": 100.0
+    },
+    {
+      "seed": 10,
+      "total": 10,
+      "failed": 0,
+      "failures": [],
+      "coverage": 100.0
+    }
+  ]
+}

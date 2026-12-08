@@ -1,0 +1,68 @@
+{
+  "die_records_total": 35280,
+  "wafers_total": 80,
+  "tuned_thresholds": {
+    "min_cluster": 12,
+    "edge_frac": 0.5,
+    "center_frac": 0.35,
+    "linearity": 0.85
+  },
+  "tune_set_accuracy_seed42": 1.0,
+  "heldout_accuracy_seed7_tuned": 0.95,
+  "heldout_accuracy_seed7_default_thresholds": 0.9,
+  "heldout_confusion_matrix": {
+    "pred_none": {
+      "true_none": 16,
+      "true_edge_ring": 0,
+      "true_cluster": 0,
+      "true_scratch": 1,
+      "true_center": 0
+    },
+    "pred_edge_ring": {
+      "true_none": 0,
+      "true_edge_ring": 6,
+      "true_cluster": 0,
+      "true_scratch": 0,
+      "true_center": 0
+    },
+    "pred_cluster": {
+      "true_none": 0,
+      "true_edge_ring": 0,
+      "true_cluster": 8,
+      "true_scratch": 1,
+      "true_center": 0
+    },
+    "pred_scratch": {
+      "true_none": 0,
+      "true_edge_ring": 0,
+      "true_cluster": 0,
+      "true_scratch": 4,
+      "true_center": 0
+    },
+    "pred_center": {
+      "true_none": 0,
+      "true_edge_ring": 0,
+      "true_cluster": 0,
+      "true_scratch": 0,
+      "true_center": 4
+    }
+  },
+  "heldout_lot_pass_rates": {
+    "1": 0.8866,
+    "2": 0.8955,
+    "3": 0.8313,
+    "4": 0.8771
+  },
+  "heldout_overall_yield": 0.8726,
+  "heldout_bin_pareto": {
+    "LEAK": 852,
+    "SPEED": 847,
+    "FUNC": 396,
+    "VMIN": 152
+  },
+  "isolation_forest_heldout": {
+    "flagged_fraction": 0.05,
+    "precision_vs_failing_dies": 0.8616780045351474,
+    "recall_vs_failing_dies": 0.33822874944370274
+  }
+}
